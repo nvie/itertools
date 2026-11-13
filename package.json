@@ -41,7 +41,7 @@
   },
   "packageManager": "pnpm@10.33.4",
   "devDependencies": {
-    "@arethetypeswrong/cli": "^0.18.2",
+    "@arethetypeswrong/cli": "^0.18.5",
     "@eslint/js": "^9.35.0",
     "@release-it/keep-a-changelog": "^7.0.1",
     "@typescript-eslint/parser": "^8.59.4",
