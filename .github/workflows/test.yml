@@ -50,6 +50,4 @@ jobs:
         run: |
           pnpm run build
           pnpm run lint:package
-        # @arethetypeswrong/cli requires Node 18+, it seems?
-        # See https://github.com/arethetypeswrong/arethetypeswrong.github.io/issues/52
-        if: ${{ matrix.node-version == '18.x' || matrix.node-version == 'latest' }}
+        if: ${{ matrix.node-version == 'latest' }}
