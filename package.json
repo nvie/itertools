@@ -50,7 +50,7 @@
     "eslint-plugin-import": "^2.32.0",
     "eslint-plugin-simple-import-sort": "^12.1.1",
     "fast-check": "^4.10.2",
-    "prettier": "^3.8.5",
+    "prettier": "^3.10.1",
     "publint": "^0.3.25",
     "release-it": "^19.2.4",
     "syncpack": "^14.3.1",
