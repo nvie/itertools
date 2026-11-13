@@ -39,26 +39,26 @@
   "engines": {
     "node": ">=22"
   },
-  "packageManager": "pnpm@10.33.1",
+  "packageManager": "pnpm@10.33.4",
   "devDependencies": {
     "@arethetypeswrong/cli": "^0.18.2",
     "@eslint/js": "^9.35.0",
     "@release-it/keep-a-changelog": "^7.0.1",
     "@typescript-eslint/parser": "^8.59.4",
-    "@vitest/coverage-istanbul": "^4.1.7",
+    "@vitest/coverage-istanbul": "^4.1.12",
     "eslint": "^9.35.0",
     "eslint-plugin-import": "^2.32.0",
     "eslint-plugin-simple-import-sort": "^12.1.1",
     "fast-check": "^4.8.0",
     "prettier": "^3.8.3",
-    "publint": "^0.3.21",
+    "publint": "^0.3.25",
     "release-it": "^19.2.4",
-    "syncpack": "^14.3.0",
+    "syncpack": "^14.3.1",
     "tsd": "^0.33.0",
     "tsup": "^8.5.1",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.59.4",
-    "vitest": "^4.1.7"
+    "vitest": "^4.1.12"
   },
   "author": "Vincent Driessen",
   "repository": {
